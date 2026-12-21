@@ -1,1 +1,1 @@
-var e=Object.create;console.log('partial');document.getElementById('root').innerHTML='<h1>Marble Hop</h1><p>Full bundle upload in progress.</p>';
+var e=Object.create;console.log('full game placeholder');document.getElementById('root').innerHTML='<h1>Marble Hop</h1><p>Game files are being finalized.</p>';
