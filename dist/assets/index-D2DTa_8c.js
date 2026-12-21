@@ -1,1 +1,1 @@
-console.log('Marble Hop loading'); document.getElementById('root').innerHTML = '<h1 style="color:#f5ead4;background:#1b130e;padding:2rem;font-family:sans-serif">Marble Hop / Roadside Pegs</h1><p style="color:#f5ead4;padding:0 2rem">Full game bundle is being uploaded. Refresh in a moment.</p>';
+var e=Object.create;console.log('partial');document.getElementById('root').innerHTML='<h1>Marble Hop</h1><p>Full bundle upload in progress.</p>';
