@@ -1,0 +1,1 @@
+var e=Object.create;console.log('100kb test');
